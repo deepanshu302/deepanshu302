@@ -1,9 +1,9 @@
 <h1 align="center">Hi 👋, I'm Deepanshu Yadav</h1>
-<h3 align="center">I am looking for roles(Full-time/Internship) roles in Technical support/developement.</h3>
+<h3 align="center">I am looking for roles(Full-time/Part-time) roles in Technical support/developement.</h3>
 
 - 🌱 I’m currently learning **Smart Contract Auditing**
 
-- 💬 Ask me about **Java Tech Support Ethereum Solidity**
+- 💬 Ask me about ** Java Tech Support Python Javascript Aws Deep Learning Ethereum Solidity**
 
 - 📫 How to reach me **deepanshu.yadav889@gmail.com**
 
