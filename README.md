@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Deepanshu Yadav</h1>
 <h3 align="center">I am looking for roles(Full-time/Part-time) roles in Technical support/developement.</h3>
 
-- 🌱 I’m currently learning **Smart Contract Auditing**
+- 🌱 I’m currently learning **Backend Engineering**
 
 - 💬 Ask me about ** Java Tech Support Python Javascript Aws Deep Learning Ethereum Solidity**
 
